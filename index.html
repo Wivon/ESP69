@@ -10,7 +10,7 @@
 </head>
 <body>
   <header class="topbar">
-    <span class="logo">Chip<span class="logo-accent">Tok</span></span>
+    <span class="logo" id="logo" title="…">Chip<span class="logo-accent">Tok</span></span>
     <span class="tagline">ESP32 & Co.</span>
     <form id="search" class="search collapsed" autocomplete="off">
       <input id="search-input" type="search" placeholder="ESP32, LoRa, RISC-V…" aria-label="Rechercher un board" />
@@ -24,7 +24,42 @@
 
   <div class="hint" id="hint">↑ scroll ↑</div>
 
+  <!-- ===== Salon secret (chat WebRTC P2P) ===== -->
+  <div id="chat-overlay" class="chat-overlay hidden">
+    <div class="chat-box">
+      <div class="chat-header">
+        <span>🔒 Salon secret</span>
+        <button id="chat-close" aria-label="Fermer">✕</button>
+      </div>
+
+      <!-- vue connexion -->
+      <div id="chat-setup" class="chat-setup">
+        <p class="chat-intro">Chat P2P éphémère. Rien n'est stocké, les messages passent directement entre navigateurs. 🛰️</p>
+        <input id="chat-nick" placeholder="Ton pseudo" maxlength="20" />
+        <button id="chat-create" class="chat-primary">➕ Créer un salon</button>
+        <div class="chat-or">— ou —</div>
+        <div class="chat-join-row">
+          <input id="chat-pin" inputmode="numeric" maxlength="6" placeholder="PIN à 6 chiffres" />
+          <button id="chat-join">Rejoindre</button>
+        </div>
+        <div id="chat-status" class="chat-status"></div>
+      </div>
+
+      <!-- vue salon -->
+      <div id="chat-room" class="chat-room hidden">
+        <div id="chat-pin-banner" class="chat-pin-banner"></div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <form id="chat-form" class="chat-form" autocomplete="off">
+          <input id="chat-msg" placeholder="Message…" maxlength="500" disabled />
+          <button type="submit" disabled>➤</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
   <script src="data.js"></script>
   <script src="app.js"></script>
+  <script src="chat.js"></script>
 </body>
 </html>
