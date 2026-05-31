@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>ChipTok — le TikTok des microcontrôleurs 🤓</title>
+  <meta name="description" content="Scroll infini de microcontrôleurs. Un easter egg pour nerds de l'électronique." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <span class="logo">Chip<span class="logo-accent">Tok</span></span>
+    <span class="tagline">ESP32 & Co.</span>
+    <form id="search" class="search collapsed" autocomplete="off">
+      <input id="search-input" type="search" placeholder="ESP32, LoRa, RISC-V…" aria-label="Rechercher un board" />
+      <button type="submit" aria-label="Rechercher">🔍</button>
+      <button type="button" id="search-clear" class="hidden" aria-label="Effacer">✕</button>
+      <ul id="results" class="results hidden" role="listbox"></ul>
+    </form>
+  </header>
+
+  <main id="feed" class="feed" aria-label="Fil de microcontrôleurs"></main>
+
+  <div class="hint" id="hint">↑ scroll ↑</div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
