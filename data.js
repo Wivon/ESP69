@@ -242,6 +242,53 @@ const BOARDS = [
     ]
   },
   {
+    name: "Raspberry Pi 3 Model B", maker: "Raspberry Pi", cat: "SBC (mini-PC)", color: "#9d0208",
+    img: "Raspberry Pi 3 Model B.jpg",
+    specs: { CPU: "Cortex-A53 quad-core", Horloge: "1.2 GHz", RAM: "1 GB", Radio: "Wi-Fi + BT 4.1", Sortie: "HDMI, 4× USB" },
+    facts: [
+      "Le premier Pi 64-bit avec Wi-Fi et Bluetooth intégrés (2016).",
+      "Celui qui a fait basculer des millions de gens vers le mini-serveur maison.",
+      "Quatre cœurs ARM pour ~35 € : le rapport démesure/prix de l'époque."
+    ]
+  },
+  {
+    name: "Raspberry Pi 3 Model B+", maker: "Raspberry Pi", cat: "SBC (mini-PC)", color: "#bd1f1f",
+    specs: { CPU: "Cortex-A53 quad-core", Horloge: "1.4 GHz", RAM: "1 GB", Radio: "Wi-Fi bi-bande + BT 4.2", Réseau: "Gigabit (via USB 2.0)" },
+    facts: [
+      "Wi-Fi bi-bande 2.4/5 GHz et un header PoE pour l'alimenter par Ethernet.",
+      "Le Gigabit passe par l'USB 2.0, donc plafonné à ~300 Mbps. Détail de nerd.",
+      "La révision la plus aboutie de la génération Pi 3."
+    ]
+  },
+  {
+    name: "Raspberry Pi 3 Model A+", maker: "Raspberry Pi", cat: "SBC compact", color: "#d84444",
+    specs: { CPU: "Cortex-A53 quad-core", Horloge: "1.4 GHz", RAM: "512 MB", Radio: "Wi-Fi bi-bande + BT", Format: "réduit, 1× USB" },
+    facts: [
+      "Toute la puissance du 3B+ dans un format compact à petit prix.",
+      "Un seul port USB et pas d'Ethernet : pensé pour les projets embarqués légers."
+    ]
+  },
+  {
+    name: "Raspberry Pi 4 Model B", maker: "Raspberry Pi", cat: "SBC (mini-PC)", color: "#c1121f",
+    img: "Raspberry_Pi_4_Model_B_-_Top.jpg",
+    specs: { CPU: "Cortex-A72 quad-core", Horloge: "1.5–1.8 GHz", RAM: "1 à 8 GB", Vidéo: "2× micro-HDMI 4K", Extra: "USB 3.0, vrai Gigabit, USB-C" },
+    facts: [
+      "Le grand saut : USB 3.0, vrai Gigabit Ethernet et jusqu'à 8 Go de RAM.",
+      "Deux sorties 4K : assez pour un vrai poste de travail Linux à 2 écrans.",
+      "Au lancement, son port USB-C refusait certains câbles trop 'intelligents'. Bug culte."
+    ]
+  },
+  {
+    name: "Raspberry Pi 400", maker: "Raspberry Pi", cat: "PC clavier", color: "#e5383b",
+    img: "RPi_400_FRONT_WHITE.jpg",
+    specs: { CPU: "Cortex-A72 quad-core", Horloge: "1.8 GHz", RAM: "4 GB", Format: "intégré dans un clavier", Sortie: "2× micro-HDMI 4K" },
+    facts: [
+      "Un Raspberry Pi 4 entier caché à l'intérieur d'un clavier, façon ordinateurs des années 80.",
+      "Tu branches écran + souris et tu as un PC complet. Hommage au ZX Spectrum.",
+      "Cadencé un peu plus haut que le Pi 4 grâce à un meilleur refroidissement passif."
+    ]
+  },
+  {
     name: "Raspberry Pi Zero 2 W", maker: "Raspberry Pi", cat: "SBC nano", color: "#a4161a",
     specs: { CPU: "Cortex-A53 quad-core", Horloge: "1 GHz", RAM: "512 MB", Radio: "Wi-Fi + BT" },
     facts: [
